@@ -1,0 +1,43 @@
+export const designTokens = {
+  colors: {
+    "--bg": "#0b0d0c",
+    "--surface": "#111513",
+    "--surface-muted": "#171c19",
+    "--foreground": "#edf6ee",
+    "--muted": "#b8c4ba",
+    "--border": "#263028",
+    "--brand-900": "#f4ffe9",
+    "--brand-700": "#d7ff6d",
+    "--brand-600": "#bdf146",
+    "--brand-500": "#9ddf4b",
+    "--brand-300": "#76b73d",
+    "--danger": "#ef4444",
+    "--warning": "#f59e0b",
+    "--success": "#bdf146",
+  },
+  fonts: {
+    "--font-montserrat": '"Montserrat", ui-sans-serif, system-ui, sans-serif',
+    "--font-poppins": '"Poppins", ui-sans-serif, system-ui, sans-serif',
+  },
+  radius: {
+    "--radius-sm": "0.5rem",
+    "--radius-md": "0.75rem",
+    "--radius-lg": "1rem",
+    "--radius-xl": "1.5rem",
+    "--radius-full": "9999px",
+  },
+  shadows: {
+    "--shadow-card": "0 1px 3px rgb(0 0 0 / 0.3)",
+    "--shadow-glow": "0 0 0 1px rgb(189 241 70 / 0.12), 0 22px 48px -32px rgb(157 223 75 / 0.7)",
+  },
+  spacing: {
+    xs: "0.25rem",
+    sm: "0.5rem",
+    md: "1rem",
+    lg: "1.5rem",
+    xl: "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem",
+    section: "5rem",
+  },
+};

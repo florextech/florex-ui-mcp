@@ -1,0 +1,128 @@
+import type { ComponentEntry } from "./types.js";
+
+export const formsComponents: ComponentEntry[] = [
+  {
+    name: "Button",
+    category: "Forms",
+    description: "Primary action button with variants, sizes, and loading state. Uses CVA for variant management.",
+    import: 'import { Button } from "@florexlabs/ui";',
+    props: [
+      { name: "variant", type: '"primary" | "secondary" | "ghost" | "danger"', default: '"primary"', description: "Visual style variant" },
+      { name: "size", type: '"sm" | "md" | "lg"', default: '"md"', description: "Button size" },
+      { name: "loading", type: "boolean", default: "false", description: "Shows spinner and disables button" },
+      { name: "disabled", type: "boolean", default: "false", description: "Disables the button" },
+      { name: "className", type: "string", description: "Additional CSS classes" },
+    ],
+    example: `<Button variant="primary" size="md">Click me</Button>\n<Button variant="secondary" loading>Saving…</Button>\n<Button variant="danger" size="sm">Delete</Button>`,
+  },
+  {
+    name: "IconButton",
+    category: "Forms",
+    description: "Square icon-only button with required aria-label for accessibility.",
+    import: 'import { IconButton } from "@florexlabs/ui";',
+    props: [
+      { name: "icon", type: "ReactNode", description: "Icon element to render" },
+      { name: "aria-label", type: "string", description: "Required accessible label" },
+      { name: "variant", type: '"primary" | "secondary" | "ghost"', default: '"ghost"', description: "Visual style" },
+      { name: "size", type: '"sm" | "md" | "lg"', default: '"md"', description: "Button size" },
+    ],
+    example: `import { Gear } from "@phosphor-icons/react";\n<IconButton icon={<Gear size={18} />} aria-label="Settings" variant="ghost" />`,
+  },
+  {
+    name: "Input",
+    category: "Forms",
+    description: "Styled text input with focus ring. Forwards ref and accepts all native input props.",
+    import: 'import { Input } from "@florexlabs/ui";',
+    props: [
+      { name: "placeholder", type: "string", description: "Placeholder text" },
+      { name: "disabled", type: "boolean", description: "Disables the input" },
+      { name: "className", type: "string", description: "Additional CSS classes" },
+    ],
+    example: `<Input placeholder="Enter your email" type="email" />`,
+  },
+  {
+    name: "Textarea",
+    category: "Forms",
+    description: "Multi-line text input. Forwards ref and accepts all native textarea props.",
+    import: 'import { Textarea } from "@florexlabs/ui";',
+    props: [
+      { name: "placeholder", type: "string", description: "Placeholder text" },
+      { name: "disabled", type: "boolean", description: "Disables the textarea" },
+      { name: "className", type: "string", description: "Additional CSS classes" },
+    ],
+    example: `<Textarea placeholder="Write a message…" rows={4} />`,
+  },
+  {
+    name: "Select",
+    category: "Forms",
+    description: "Custom dropdown select with keyboard-accessible listbox pattern.",
+    import: 'import { Select } from "@florexlabs/ui";',
+    props: [
+      { name: "options", type: "{ value: string; label: string }[]", description: "Array of options" },
+      { name: "value", type: "string", description: "Currently selected value" },
+      { name: "onChange", type: "(value: string) => void", description: "Called when selection changes" },
+      { name: "placeholder", type: "string", default: '"Select…"', description: "Placeholder text" },
+      { name: "disabled", type: "boolean", description: "Disables the select" },
+    ],
+    example: `const [val, setVal] = useState("");\n<Select\n  options={[{ value: "a", label: "Option A" }, { value: "b", label: "Option B" }]}\n  value={val}\n  onChange={setVal}\n  placeholder="Choose…"\n/>`,
+  },
+  {
+    name: "Checkbox",
+    category: "Forms",
+    description: "Styled checkbox with optional label. Forwards ref.",
+    import: 'import { Checkbox } from "@florexlabs/ui";',
+    props: [
+      { name: "label", type: "string", description: "Label text displayed next to checkbox" },
+      { name: "id", type: "string", description: "HTML id for label association" },
+      { name: "checked", type: "boolean", description: "Checked state" },
+      { name: "onChange", type: "ChangeEventHandler", description: "Change handler" },
+    ],
+    example: `<Checkbox id="terms" label="I agree to the terms" />`,
+  },
+  {
+    name: "RadioGroup",
+    category: "Forms",
+    description: "Radio button group with context-based state management. Use with RadioItem children.",
+    import: 'import { RadioGroup, RadioItem } from "@florexlabs/ui";',
+    props: [
+      { name: "name", type: "string", description: "HTML name attribute for the radio group" },
+      { name: "value", type: "string", description: "Currently selected value" },
+      { name: "onChange", type: "(value: string) => void", description: "Called when selection changes" },
+    ],
+    example: `<RadioGroup name="plan" value={plan} onChange={setPlan}>\n  <RadioItem value="free" label="Free" />\n  <RadioItem value="pro" label="Pro" />\n</RadioGroup>`,
+  },
+  {
+    name: "Switch",
+    category: "Forms",
+    description: "Toggle switch built on a styled checkbox input with optional label.",
+    import: 'import { Switch } from "@florexlabs/ui";',
+    props: [
+      { name: "label", type: "string", description: "Label text" },
+      { name: "id", type: "string", description: "HTML id for label association" },
+      { name: "checked", type: "boolean", description: "Checked state" },
+      { name: "onChange", type: "ChangeEventHandler", description: "Change handler" },
+    ],
+    example: `<Switch id="notifications" label="Enable notifications" />`,
+  },
+  {
+    name: "Label",
+    category: "Forms",
+    description: "Form label with consistent styling. Forwards ref.",
+    import: 'import { Label } from "@florexlabs/ui";',
+    props: [
+      { name: "htmlFor", type: "string", description: "ID of the associated form element" },
+      { name: "className", type: "string", description: "Additional CSS classes" },
+    ],
+    example: `<Label htmlFor="email">Email address</Label>\n<Input id="email" />`,
+  },
+  {
+    name: "FormMessage",
+    category: "Forms",
+    description: "Displays a form validation error message in danger color.",
+    import: 'import { FormMessage } from "@florexlabs/ui";',
+    props: [
+      { name: "message", type: "string", description: "Error message to display. Renders nothing if empty." },
+    ],
+    example: `<FormMessage message="This field is required" />`,
+  },
+];

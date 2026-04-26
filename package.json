@@ -1,0 +1,30 @@
+{
+  "name": "@florexlabs/ui-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for @florexlabs/ui — lets AI assistants understand and generate code using Florex UI components",
+  "type": "module",
+  "bin": {
+    "florex-ui-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Florex Labs",
+    "url": "https://florexlabs.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/florextech/florex-ui-mcp.git"
+  },
+  "keywords": ["mcp", "florex", "ui", "ai", "claude", "cursor", "component-library"]
+}
