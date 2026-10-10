@@ -54,7 +54,7 @@ Add to `.cursor/mcp.json` in your project:
 
 ## Component Categories
 
-- **Forms** (10): Button, IconButton, Input, Textarea, Select, Checkbox, RadioGroup, Switch, Label, FormMessage
+- **Forms** (10): Button, IconButton, Input (including native date, time, and date-time controls), Textarea, Select, Checkbox, RadioGroup, Switch, Label, FormMessage
 - **Data Display** (11): Card, Badge, Tag, Avatar, Table, Code, CodeBlock, Kbd, Status, Stat, DataList
 - **Typography** (5): Heading, Text, Blockquote, Highlight, List
 - **Feedback** (5): Alert, EmptyState, Spinner, Skeleton, Progress

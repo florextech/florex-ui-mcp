@@ -31,14 +31,16 @@ export const formsComponents: ComponentEntry[] = [
   {
     name: "Input",
     category: "Forms",
-    description: "Styled text input with focus ring. Forwards ref and accepts all native input props.",
+    description: "Styled native input with a focus ring. Date, time, and datetime-local fields also receive the Florex dark theme, tabular numerals, and calendar trigger styling.",
     import: 'import { Input } from "@florexlabs/ui";',
     props: [
+      { name: "type", type: '"text" | "email" | "date" | "time" | "datetime-local" | …', default: '"text"', description: "Native input type; use date, time, or datetime-local for themed browser pickers" },
       { name: "placeholder", type: "string", description: "Placeholder text" },
+      { name: "min / max", type: "string", description: "Bounds date, time, or datetime-local values" },
       { name: "disabled", type: "boolean", description: "Disables the input" },
       { name: "className", type: "string", description: "Additional CSS classes" },
     ],
-    example: `<Input placeholder="Enter your email" type="email" />`,
+    example: `<Label htmlFor="publish-at">Publish at</Label>\n<Input id="publish-at" type="datetime-local" min="2026-10-10T09:00" />`,
   },
   {
     name: "Textarea",

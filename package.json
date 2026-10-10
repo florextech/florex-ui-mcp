@@ -1,6 +1,6 @@
 {
   "name": "@florexlabs/ui-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for @florexlabs/ui — lets AI assistants understand and generate code using Florex UI components",
   "type": "module",
   "bin": {
@@ -26,5 +26,13 @@
     "type": "git",
     "url": "git+https://github.com/florextech/florex-ui-mcp.git"
   },
-  "keywords": ["mcp", "florex", "ui", "ai", "claude", "cursor", "component-library"]
+  "keywords": [
+    "mcp",
+    "florex",
+    "ui",
+    "ai",
+    "claude",
+    "cursor",
+    "component-library"
+  ]
 }
